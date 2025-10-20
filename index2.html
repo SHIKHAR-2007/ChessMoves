@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style2.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form class="chessForm"id="chessForm">
+        <div>
+      <label for="piece">Choose Piece:</label>
+      <input list="pieces" id="piece" name="piece" required>
+      <datalist id="pieces">
+       <option value="Pawn">
+       <option value="Knight">
+       <option value="Bishop">
+       <option value="Rook">
+       <option value="Queen">
+       <option value="King">
+      </datalist>
+        </div>
+      <div>
+       <label for="color">Choose Color</label>
+       <input list="colors" id="color" name="color" required>
+       <datalist id="colors">
+         <option value="White">
+         <option value="Black">
+       </datalist>
+      </div>
+    
+      <button type="submit">Submit</button>
+    
+    </form>
+  
+</body>
+</html>

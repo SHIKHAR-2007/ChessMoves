@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "ChessMoves",
+			"path": "."
+		},
+		{
+			"name": "ChessSVG",
+			"path": "../../ChessSVG"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ChessMoves"
+	}
+}

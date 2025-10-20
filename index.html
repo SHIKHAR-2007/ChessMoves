@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+</head>
+<body>
+
+  <div class="button-s">
+  <button id="Layout" class="Layout-Viewer">View Layout</button>
+  <button id="Clear" class="Clear-Layout">Clear-Layout</button>
+  <div class="page-settings">
+    <button id="themeChanger">
+        <div class="container">
+        <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24" 
+        fill="#0061ff"><g fill="#0061ff"><path d="M12 16a4 4 0 0 0 0-8v8Z"/><path fill-rule="evenodd"
+        d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10S17.523 2 12 2Zm0 2v4a4 4 0 1 0 0 8v4a8 8 0 1 0 0-16Z" 
+        clip-rule="evenodd"/></g>
+        </svg>
+       </div>
+    </button>
+   </div>
+  </div>
+
+   <form class="chessForm"id="chessForm">
+        <div>
+      <label for="piece">Choose Piece:</label>
+      <input list="pieces" id="piece" name="piece" required>
+      <datalist id="pieces">
+       <option value="Pawn">
+       <option value="Knight">
+       <option value="Bishop">
+       <option value="Rook">
+       <option value="Queen">
+       <option value="King">
+      </datalist>
+        </div>
+      <div>
+       <label for="color">Choose Color</label>
+       <input list="colors" id="color" name="color" required>
+       <datalist id="colors">
+         <option value="White">
+         <option value="Black">
+       </datalist>
+      </div>
+      <div>
+       <label for="position">Position</label>
+       <input id="position" type="text" placeholder="D4" required>
+      </div>
+      <div>
+       <label for="textColor">Text Color</label>
+       <input id="textColor" type="color" value="#0505ff">
+      </div>
+      <div>
+       <label>&nbsp;</label>
+       <button id="action" type="submit">Submit</button>
+      </div>
+    </form>
+    <div class="chess-board">
+         <div class="cl0">
+          <div class="num"></div>
+          <div id="num_Int" class="num">8</div>
+          <div id="num_Int" class="num">7</div>
+          <div id="num_Int" class="num">6</div>
+          <div id="num_Int" class="num">5</div>
+          <div id="num_Int" class="num">4</div>
+          <div id="num_Int" class="num">3</div>
+          <div id="num_Int" class="num">2</div>
+          <div id="num_Int" class="num">1</div>
+        </div>
+        <div class="cl1">
+          <div id="num_Alpha"class="num">A</div>
+          <div id="A8" class="boxes">A8</div>
+          <div id="A7" class="boxes">A7</div>
+          <div id="A6" class="boxes">A6</div>
+          <div id="A5" class="boxes">A5</div>
+          <div id="A4" class="boxes">A4</div>
+          <div id="A3" class="boxes">A3</div>
+          <div id="A2" class="boxes">A2</div>
+          <div id="A1" class="boxes">A1</div>
+          
+        </div>
+         <div class="cl2">
+          <div  id="num_Alpha" class="num">B</div> 
+          <div id="B8" class="boxes">B8</div>
+          <div id="B7" class="boxes">B7</div>
+          <div id="B6" class="boxes">B6</div>
+          <div id="B5" class="boxes">B5</div>
+          <div id="B4" class="boxes">B4</div>
+          <div id="B3" class="boxes">B3</div>
+          <div id="B2" class="boxes">B2</div>
+          <div id="B1" class="boxes">B1</div>
+          
+        </div>
+         <div class="cl3">
+          <div id="num_Alpha" class="num">C</div> 
+          <div id="C8" class="boxes">C8</div>
+          <div id="C7" class="boxes">C7</div>
+          <div id="C6" class="boxes">C6</div>
+          <div id="C5" class="boxes">C5</div>
+          <div id="C4" class="boxes">C4</div>
+          <div id="C3" class="boxes">C3</div>
+          <div id="C2" class="boxes">C2</div>
+          <div id="C1" class="boxes">C1</div>
+          
+        </div>
+         <div class="cl4">
+           <div id="num_Alpha" class="num">D</div> 
+          <div id="D8" class="boxes">D8</div>
+          <div id="D7" class="boxes">D7</div>
+          <div id="D6" class="boxes">D6</div>
+          <div id="D5" class="boxes">D5</div>
+          <div id="D4" class="boxes">D4</div>
+          <div id="D3" class="boxes">D3</div>
+          <div id="D2" class="boxes">D2</div>
+          <div id="D1" class="boxes">D1</div>
+          
+        </div>
+         <div class="cl5">
+           <div id="num_Alpha" class="num">E</div> 
+          <div id="E8" class="boxes">E8</div>
+          <div id="E7" class="boxes">E7</div>
+          <div id="E6" class="boxes">E6</div>
+          <div id="E5" class="boxes">E5</div>
+          <div id="E4" class="boxes">E4</div>
+          <div id="E3" class="boxes">E3</div>
+          <div id="E2" class="boxes">E2</div>
+          <div id="E1" class="boxes">E1</div>
+          
+        </div>
+         <div class="cl6">
+             <div id="num_Alpha" class="num">F</div> 
+          <div id="F8" class="boxes">F8</div>
+          <div id="F7" class="boxes">F7</div>
+          <div id="F6" class="boxes">F6</div>
+          <div id="F5" class="boxes">F5</div>
+          <div id="F4" class="boxes">F4</div>
+          <div id="F3" class="boxes">F3</div>
+          <div id="F2" class="boxes">F2</div>
+          <div id="F1" class="boxes">F1</div>
+          
+        </div>
+         <div class="cl7">
+          <div  id="num_Alpha" class="num">G</div> 
+          <div id="G8" class="boxes">G8</div>
+          <div id="G7" class="boxes">G7</div>
+          <div id="G6" class="boxes">G6</div>
+          <div id="G5" class="boxes">G5</div>
+          <div id="G4" class="boxes">G4</div>
+          <div id="G3" class="boxes">G3</div>
+          <div id="G2" class="boxes">G2</div>
+          <div id="G1" class="boxes">G1</div>
+          
+        </div>
+         <div class="cl8">
+             <div id="num_Alpha" class="num">H</div> 
+          <div id="H8" class="boxes">H8</div>
+          <div id="H7" class="boxes">H7</div>
+          <div id="H6" class="boxes">H6</div>
+          <div id="H5" class="boxes">H5</div>
+          <div id="H4" class="boxes">H4</div>
+          <div id="H3" class="boxes">H3</div>
+          <div id="H2" class="boxes">H2</div>
+          <div id="H1" class="boxes">H1</div>
+          
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+</body>
+</html>
